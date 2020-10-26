@@ -2,7 +2,7 @@ Welcome to the teachers-portal wiki!
 
 Work Division (Rough):
 
-Client application - omri/evan
+Client application - omri/evan \n
 MongoDB Schema - winston/omri
 Django - Model (DB schema) - winston
 Setup starter Django app in repo and figure out how to link that with mongoDB - evan
